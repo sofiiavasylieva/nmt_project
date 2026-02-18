@@ -1,0 +1,264 @@
+{
+    "topics": [
+      {
+        "id": "numbers",
+        "title": "Числа та вирази",
+        "levels": [
+          {
+            "type": "Easy",
+            "questions": [
+              { "text": "Обчисліть: |-5.8| + |-2.2|", "options": ["3.6", "8", "-8", "-3.6"], "correct": 1, "explanation": "Модуль завжди невід'ємний: 5.8 + 2.2 = 8." },
+              { "text": "Яке з чисел є ірраціональним?", "options": ["√4", "0.25", "√5", "1/3"], "correct": 2, "explanation": "√5 неможливо представити як точний дріб." },
+              { "text": "Знайдіть 20% від 150", "options": ["20", "25", "30", "45"], "correct": 2, "explanation": "150 * 0.2 = 30." }
+            ]
+          },
+          {
+            "type": "Medium",
+            "questions": [
+              { "text": "Спростіть: (a⁻³)² * a⁸", "options": ["a²", "a¹⁴", "a⁻²", "a⁶"], "correct": 0, "explanation": "a⁻⁶ * a⁸ = a²." }
+            ]
+          },
+          {
+            "type": "Hard",
+            "questions": [
+              { "text": "Обчисліть: log₂(1/8) + log₅(√5)", "options": ["-2.5", "-3.5", "2.5", "3"], "correct": 0, "explanation": "-3 + 0.5 = -2.5." }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "equations",
+        "title": "Рівняння та нерівності",
+        "levels": [
+          {
+            "type": "Easy",
+            "questions": [
+              { "text": "Розв'яжіть: 2x - 10 = 0", "options": ["-5", "5", "0.2", "2"], "correct": 1, "explanation": "2x = 10 => x = 5." },
+              { "text": "3ˣ = 27. x = ?", "options": ["1", "2", "3", "9"], "correct": 2, "explanation": "3³ = 27." },
+              { "text": "Розв'яжіть: x/2 = 4", "options": ["2", "6", "8", "16"], "correct": 2, "explanation": "x = 4 * 2 = 8." }
+            ]
+          },
+          {
+            "type": "Medium",
+            "questions": [
+              { "text": "Сума коренів x² - 5x + 6 = 0:", "options": ["5", "-5", "6", "1"], "correct": 0, "explanation": "За Вієта: x₁ + x₂ = -(-5) = 5." }
+            ]
+          },
+          {
+            "type": "Hard",
+            "questions": [
+              { "text": "Розв'яжіть: |x - 3| = 2x", "options": ["1; -3", "1", "-3", "немає"], "correct": 1, "explanation": "Тільки x=1 підходить під умову 2x ≥ 0." }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "functions",
+        "title": "Функції",
+        "levels": [
+          {
+            "type": "Easy",
+            "questions": [
+              { "text": "y = 3x - 1, знайти y(2):", "options": ["5", "7", "4", "2"], "correct": 0, "explanation": "3*2 - 1 = 5." },
+              { "text": "Яка функція лінійна?", "options": ["y=x²", "y=5/x", "y=2x+3", "y=√x"], "correct": 2, "explanation": "Має вигляд y = kx + b." },
+              { "text": "f(x)=x. Знайти f(10)", "options": ["0", "1", "10", "100"], "correct": 2, "explanation": "Значення аргументу дорівнює значенню функції." }
+            ]
+          },
+          {
+            "type": "Medium",
+            "questions": [
+              { "text": "Область визначення y = 5/(x-4):", "options": ["R", "x ≠ 4", "x > 4", "x < 5"], "correct": 1, "explanation": "Знаменник не 0: x ≠ 4." }
+            ]
+          },
+          {
+            "type": "Hard",
+            "questions": [
+              { "text": "Критичні точки f(x) = x³ - 3x:", "options": ["0", "1", "1; -1", "3; -3"], "correct": 2, "explanation": "3x² - 3 = 0 => x² = 1 => x = ±1." }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "geometry",
+        "title": "Планіметрія",
+        "levels": [
+          {
+            "type": "Easy",
+            "questions": [
+              { "text": "Сума суміжних кутів:", "options": ["90°", "180°", "360°", "100°"], "correct": 1, "explanation": "Завжди 180 за властивістю." },
+              { "text": "P квадрата зі стороною 4:", "options": ["8", "12", "16", "20"], "correct": 2, "explanation": "4 * 4 = 16." },
+              { "text": "Трикутник, де всі сторони рівні:", "options": ["Рівнобедрений", "Прямокутний", "Рівносторонній", "Різносторонній"], "correct": 2, "explanation": "Це визначення рівностороннього трикутника." }
+            ]
+          },
+          {
+            "type": "Medium",
+            "questions": [
+              { "text": "S трикутника з катетами 3 і 4:", "options": ["12", "7", "6", "5"], "correct": 2, "explanation": "0.5 * 3 * 4 = 6." }
+            ]
+          },
+          {
+            "type": "Hard",
+            "questions": [
+              { "text": "Кут правильного шестикутника:", "options": ["60°", "90°", "120°", "108°"], "correct": 2, "explanation": "180(6-2)/6 = 120°." }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "stereometry",
+        "title": "Стереометрія",
+        "levels": [
+          {
+            "type": "Easy",
+            "questions": [
+              { "text": "Скільки граней у куба?", "options": ["4", "6", "8", "12"], "correct": 1, "explanation": "У куба 6 квадратних граней." },
+              { "text": "V куба з ребром 2:", "options": ["4", "6", "8", "12"], "correct": 2, "explanation": "2³ = 8." },
+              { "text": "Основа циліндра - це:", "options": ["Квадрат", "Круг", "Трикутник", "Ромб"], "correct": 1, "explanation": "Циліндр має дві паралельні круглі основи." }
+            ]
+          },
+          {
+            "type": "Medium",
+            "questions": [
+              { "text": "S повної поверхні куба з ребром 2:", "options": ["8", "16", "24", "12"], "correct": 2, "explanation": "6 * (2²) = 24." }
+            ]
+          },
+          {
+            "type": "Hard",
+            "questions": [
+              { "text": "V циліндра (r=2, h=5):", "options": ["10π", "20π", "25π", "15π"], "correct": 1, "explanation": "πr²h = π * 4 * 5 = 20π." }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "trigonometry",
+        "title": "Тригонометрія",
+        "levels": [
+          {
+            "type": "Easy",
+            "questions": [
+              { "text": "sin²x + cos²x = ?", "options": ["0", "1", "tg x", "sin 2x"], "correct": 1, "explanation": "Основна тотожність." },
+              { "text": "tg 45° дорівнює:", "options": ["0", "1", "√3", "√3/3"], "correct": 1, "explanation": "За таблицею tg 45° = 1." },
+              { "text": "cos 0° дорівнює:", "options": ["0", "1", "-1", "0.5"], "correct": 1, "explanation": "Косинус 0 градусів становить 1." }
+            ]
+          },
+          {
+            "type": "Medium",
+            "questions": [
+              { "text": "Спростіть: 2 sin x cos x", "options": ["sin 2x", "cos 2x", "2 sin x", "tg 2x"], "correct": 0, "explanation": "Формула подвійного кута." }
+            ]
+          },
+          {
+            "type": "Hard",
+            "questions": [
+              { "text": "Розв'яжіть: sin x = 1", "options": ["πk", "π/2 + πk", "π/2 + 2πk", "2πk"], "correct": 2, "explanation": "Точка (0;1) на колі." }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "probability",
+        "title": "Ймовірність",
+        "levels": [
+          {
+            "type": "Easy",
+            "questions": [
+              { "text": "Ймовірність вірогідної події:", "options": ["0", "0.5", "1", "100"], "correct": 2, "explanation": "Подія, що точно відбудеться = 1." },
+              { "text": "Мода ряду 1, 2, 2, 3:", "options": ["1", "2", "3", "0"], "correct": 1, "explanation": "2 зустрічається найчастіше." },
+              { "text": "Медіана ряду 1, 3, 5:", "options": ["1", "3", "5", "9"], "correct": 1, "explanation": "Середнє число у впорядкованому ряду." }
+            ]
+          },
+          {
+            "type": "Medium",
+            "questions": [
+              { "text": "У ящику 3 білі і 7 чорних куль. P(білої)?", "options": ["0.3", "0.7", "1/3", "3/7"], "correct": 0, "explanation": "3 / 10 = 0.3." }
+            ]
+          },
+          {
+            "type": "Hard",
+            "questions": [
+              { "text": "Середнє 4 чисел дорівнює 10. Сума?", "options": ["2.5", "40", "14", "20"], "correct": 1, "explanation": "10 * 4 = 40." }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "progressions",
+        "title": "Прогресії",
+        "levels": [
+          {
+            "type": "Easy",
+            "questions": [
+              { "text": "d для 2, 5, 8...:", "options": ["2", "3", "5", "1"], "correct": 1, "explanation": "5 - 2 = 3." },
+              { "text": "b₁=3, q=2. b₂ = ?", "options": ["5", "6", "1.5", "9"], "correct": 1, "explanation": "3 * 2 = 6." },
+              { "text": "a₁=1, d=2. a₂ = ?", "options": ["1", "2", "3", "4"], "correct": 2, "explanation": "1 + 2 = 3." }
+            ]
+          },
+          {
+            "type": "Medium",
+            "questions": [
+              { "text": "a₁=10, a₂=14. a₁₀ = ?", "options": ["46", "50", "36", "40"], "correct": 0, "explanation": "10 + 9*4 = 46." }
+            ]
+          },
+          {
+            "type": "Hard",
+            "questions": [
+              { "text": "Сума нескінченної b₁=6, q=0.5:", "options": ["12", "9", "3", "∞"], "correct": 0, "explanation": "6 / (1-0.5) = 12." }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "logarithms",
+        "title": "Логарифми",
+        "levels": [
+          {
+            "type": "Easy",
+            "questions": [
+              { "text": "log₃ 9 = ?", "options": ["1", "2", "3", "9"], "correct": 1, "explanation": "3² = 9." },
+              { "text": "lg 100 = ?", "options": ["1", "2", "10", "0"], "correct": 1, "explanation": "10² = 100." },
+              { "text": "log₅ 1 = ?", "options": ["0", "1", "5", "-1"], "correct": 0, "explanation": "Будь-яке число в 0 степені дорівнює 1." }
+            ]
+          },
+          {
+            "type": "Medium",
+            "questions": [
+              { "text": "log₂ 16 - log₂ 2 =", "options": ["8", "4", "3", "1"], "correct": 2, "explanation": "log₂ 8 = 3." }
+            ]
+          },
+          {
+            "type": "Hard",
+            "questions": [
+              { "text": "log₅ 250 - log₅ 2 =", "options": ["125", "5", "3", "2"], "correct": 2, "explanation": "log₅ 125 = 3." }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "derivative",
+        "title": "Похідна",
+        "levels": [
+          {
+            "type": "Easy",
+            "questions": [
+              { "text": "(x³)' = ?", "options": ["3x", "x²", "3x²", "x⁴/4"], "correct": 2, "explanation": "За n*xⁿ⁻¹." },
+              { "text": "Похідна від 5:", "options": ["5", "1", "0", "x"], "correct": 2, "explanation": "Похідна числа завжди 0." },
+              { "text": "(x)' = ?", "options": ["0", "1", "x", "2"], "correct": 1, "explanation": "Похідна x дорівнює 1." }
+            ]
+          },
+          {
+            "type": "Medium",
+            "questions": [
+              { "text": "f(x) = sin x, f'(π) = ?", "options": ["0", "1", "-1", "cos x"], "correct": 2, "explanation": "cos(π) = -1." }
+            ]
+          },
+          {
+            "type": "Hard",
+            "questions": [
+              { "text": "f(x) = eˣ + x, f'(0) = ?", "options": ["0", "1", "2", "e"], "correct": 2, "explanation": "e⁰ + 1 = 1 + 1 = 2." }
+            ]
+          }
+        ]
+      }
+    ]
+  }
